@@ -1,0 +1,6 @@
+bash
+gcloud compute instance-groups managed create app-mig \
+  --base-instance-name=app-server \
+  --size=2 \
+  --template=app-template \
+  --zone=us-central1-a
